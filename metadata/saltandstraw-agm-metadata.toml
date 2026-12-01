@@ -3,7 +3,7 @@ experience_file = "saltandstraw-agm-experience.toml"
 skills_file = "saltandstraw-agm-skills.toml"
 
 [lang.en]
-header_quote = "West Village shift coordinator and former theatre house manager."
+header_quote = "West Village Shift Coordinator, former theatre house manager and solo business owner."
 cv_footer = "Salt & Straw | Assistant General Manager Application"
 
 [layout.header]
