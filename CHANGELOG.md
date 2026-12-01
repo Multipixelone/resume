@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.1.4] - 2026-12-01
+
+### ✍️ Content
+
+- *(content)* Expand salt and straw agm experience in [90184de](https://github.com/Multipixelone/resume/commit/90184def4ffb4a08a86c0062923c054c5e723d12)
+
 ## [3.1.3] - 2026-12-01
 
 ### ⚙️ Miscellaneous Tasks
