@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.1.3] - 2026-12-01
+
+### ⚙️ Miscellaneous Tasks
+
+- *(deps)* Update cachix/install-nix-action action to v32 (#154) in [9d6b826](https://github.com/Multipixelone/resume/commit/9d6b826a69bc0745747edf7d1a284bc786eca2b5)
+- *(deps)* Update cachix/install-nix-action action to v32.1.0 (#156) in [a474123](https://github.com/Multipixelone/resume/commit/a474123dca2f2f2ee506cee7c4b500bb1a2e9d56)
+- *(deps)* Update nixbuild/nix-quick-install-action action to v36 (#158) in [59f77e6](https://github.com/Multipixelone/resume/commit/59f77e6133ce03f01d72b73d23df64087cf67e31)
+- *(deps)* Update flake.lock (#159) in [bb181e2](https://github.com/Multipixelone/resume/commit/bb181e28b901f9244c67003968d107cddede7e2a)
+
+### ✍️ Content
+
+- *(content)* Sharpen salt and straw agm resume in [be48338](https://github.com/Multipixelone/resume/commit/be48338a5b946a241bec867c880f1df402fa12e7)
+
 ## [3.1.2] - 2026-11-18
 
 ### 🚀 Features
