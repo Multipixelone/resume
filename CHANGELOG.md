@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.1.5] - 2026-12-12
+
+### ⚙️ Miscellaneous Tasks
+
+- *(deps)* Update flake.lock (#164) in [0c7a1ec](https://github.com/Multipixelone/resume/commit/0c7a1ec43b9cb66a7bb8944ac6e400d23aa27035)
+
+### 📋 Template
+
+- *(template)* Add adaptive spacing to short resumes in [43ee0a0](https://github.com/Multipixelone/resume/commit/43ee0a0d28f1fb08e13b6b82c769ac15322144b0)
+
 ## [3.1.4] - 2026-12-01
 
 ### ✍️ Content
