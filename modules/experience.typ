@@ -48,8 +48,9 @@
       block(breakable: false, heading + entry)
       first = false
     } else {
+      [#v(8pt)<cv-entry-gap>]
       entry
     }
-    v(8pt)
   }
+  if not first { v(8pt) }
 }

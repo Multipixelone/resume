@@ -16,7 +16,7 @@
 #let rust = rgb("#b54a00")
 #let rule = rgb("#ddd6c6")
 
-#show: cv.with(metadata)
+#show: cv.with(metadata, breathe: false)
 #set page(fill: paper, margin: (x: 0.75in, y: 0.65in))
 #set text(fill: ink, hyphenate: false)
 

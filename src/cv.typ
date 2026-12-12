@@ -264,7 +264,7 @@
   }
 
   block(breakable: false, {
-    v(beforeSectionSkip)
+    [#v(beforeSectionSkip)<cv-section-gap>]
     if nonLatin {
       sectionTitleStyle(title, color: accentColor)
     } else {
@@ -518,8 +518,7 @@
     if upcoming(c.at(1)) { hasUpcoming = true }
   }
 
-  table(
-    // columns: (1fr,) * 4,
+  [#table(
     columns: (35%, 18%, 30%, 17%),
     inset: 3pt,
     column-gutter: 0pt,
@@ -541,7 +540,7 @@
         skillTypeStyle(director),
       )
     }
-  )
+  )<cv-credits>]
 
   if hasUpcoming {
     v(-8pt)

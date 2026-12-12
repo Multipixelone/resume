@@ -5,10 +5,7 @@
 #let metadata = mergeDicts(baseMetadata, repSheetMetadata)
 #let cvSection = cvSection.with(metadata: metadata)
 
-#show: cv.with(
-  metadata,
-  // profilePhoto: image("../metadata/qr-code.png")
-)
+#show: cv.with(metadata, breathe: false)
 #let repTable(metadata) = {
   let songStyle(str) = {
     align(left, text(size: 10pt, str))

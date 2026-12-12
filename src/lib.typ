@@ -23,26 +23,76 @@
   (regularFonts: regularFonts, headerFont: headerFont)
 }
 
+// Maximum additions to the existing section, entry, and credit-row gaps.
+#let _sectionSpread = 8pt
+#let _entrySpread = 6pt
+#let _creditSpread = 1.5pt
+
+#let _spreadCv(scale, body) = {
+  show <cv-section-gap>: gap => context {
+    if counter(<cv-section-gap>).get().first() > 1 {
+      v(gap.amount + scale * _sectionSpread)
+    } else { gap }
+  }
+  show <cv-entry-gap>: gap => v(gap.amount + scale * _entrySpread)
+  show <cv-credits>: set table(row-gutter: scale * _creditSpread)
+  body
+}
+
+#let _breatheCv(body) = context {
+  let end = query(<cv-body-end>)
+  let scale = none
+  if end.len() == 1 {
+    let marker = end.first()
+    let pos = marker.location().position()
+    if marker.value != none {
+      // Keep the decision from the natural layout, not the expanded endpoint.
+      // Fall back to the original flow if something still pushes the body down.
+      scale = if pos.page == 1 and pos.y <= 735pt { marker.value } else { 0 }
+    } else {
+      scale = 0
+      if pos.page == 1 and pos.y < 710pt {
+        // Read actual, naturally paginated content. Each tagged gap contributes
+        // at most its cap, so there is no need to measure or reflow a copy.
+        let sectionGaps = calc.max(0, query(<cv-section-gap>).len() - 1)
+        let entryGaps = query(<cv-entry-gap>).len()
+        let creditGaps = query(<cv-credits>)
+          .map(tab => {
+            calc.max(0, tab.children.len() / tab.columns.len() - 1)
+          })
+          .sum(default: 0)
+        let capacity = (
+          sectionGaps * _sectionSpread
+            + entryGaps * _entrySpread
+            + creditGaps * _creditSpread
+        )
+        if capacity > 0pt { scale = calc.min(1, (720pt - pos.y) / capacity) }
+      }
+    }
+  }
+  if scale != none and scale > 0 { _spreadCv(scale, body) } else { body }
+  [#std.metadata(scale)<cv-body-end>]
+}
+
 /* Layout */
 #let cv(
   metadata,
   profilePhoto: image("./avatar.png"),
+  breathe: true,
   doc,
 ) = {
   let fonts = _resolveFonts(metadata)
+  let noFooter = sys.inputs.at("no_footer", default: "false") == "true"
 
   set text(font: fonts.regularFonts, weight: "regular", size: fs(10pt))
   set align(left)
   set page(
     paper: "us-letter",
     margin: (left: 1.4cm, right: 1.4cm, top: 1.3cm, bottom: 1.3cm),
-    footer: if sys.inputs.at("no_footer", default: "false") == "true" {
-      none
-    } else { _cvFooter(metadata) },
+    footer: if noFooter { none } else { _cvFooter(metadata) },
   )
 
-  let showHeader = metadata.layout.header.at("display_header", default: true)
-  if showHeader {
+  let header = if metadata.layout.header.at("display_header", default: true) {
     _cvHeader(
       metadata,
       profilePhoto,
@@ -51,7 +101,15 @@
       awesomeColors,
     )
   }
-  doc
+  if breathe and not noFooter {
+    _breatheCv({
+      header
+      doc
+    })
+  } else {
+    header
+    doc
+  }
 }
 
 #let coverLetter(
