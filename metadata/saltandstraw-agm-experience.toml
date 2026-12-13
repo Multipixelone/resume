@@ -1,16 +1,30 @@
 [jobs.shift-coordinator]
 title = "Shift Coordinator"
 company = "Salt & Straw"
-date = "April 2026 - Present"
+date = "May 7, 2026 - Present"
 location = "West Village, New York, NY"
-summary = "Train new hires and manage station rotations using the Daily Visual Planner."
+summary = "Run shifts, assign stations using the Daily Visual Planner, and adjust rotations during rushes. Train new hires, handle guest issues, and sometimes open or close the shop solo."
 
 [jobs.house-manager]
 title = "House & Facilities Manager"
 company = "Bridgetown Conservatory of Musical Theatre"
 date = "October 2021 - September 2022"
 location = "Portland, OR"
-summary = "Ran front of house for live shows, from setting up the venue and taking tickets to keeping the lobby moving at intermission. On solo shifts, took responsibility for the building: opened and closed the theatre, handled patron complaints and equipment failures, and kept the theatre and rehearsal rooms clean and stocked. Served as the main contact for renters and building management."
+summary = "Worked concessions and supported food and beverage service at galas and fundraisers, including setting tables and serving food at donor galas. Coordinated with caterers for donor events. Ran front of house for live shows, from venue setup and ticketing through intermission. Opened and closed the theatre on solo shifts, handled patron complaints and equipment failures, and served as the main contact for renters and building management."
+
+[jobs.student-ambassador]
+title = "Student Ambassador"
+company = "Molloy University"
+date = "October 2022 - May 2026"
+location = "Rockville Centre, NY"
+summary = "Led campus tours for prospective students and families, adapting each tour to the group and answering questions about academics and student life. Helped admissions run welcome events and open houses."
+
+[jobs.concessions]
+title = "Usher & Concessions"
+company = "Northwest Children's Theatre"
+date = "2017-2019"
+location = "Portland, OR"
+summary = "Ushered at performances and ran the concession stand, selling hot and cold food."
 
 [jobs.voiceover]
 title = "Owner, Voiceover Business"

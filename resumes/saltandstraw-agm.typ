@@ -9,13 +9,13 @@
 
 #experience(
   metadata,
-  title: "Leadership & Operations",
-  only: (
-    "house-manager",
-    "developer-relations",
-    "voiceover",
-    "shift-coordinator",
-  ),
+  title: "Food Service & Leadership",
+  only: ("shift-coordinator", "house-manager", "student-ambassador", "concessions"),
+)
+#experience(
+  metadata,
+  title: "Additional Experience",
+  only: ("developer-relations", "voiceover"),
 )
 #skills(metadata)
 #importModules(("education",))

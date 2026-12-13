@@ -131,13 +131,13 @@ Each entry includes the canonical facts, every summary variant that's been writt
 
 ### Shift Coordinator - Salt & Straw
 
-- **Dates:** April 2026 - Present
+- **Dates:** May 7, 2026 - Present. Finn confirmed on 2026-12-09 that this is both the employment start and the Shift Coordinator start; Finn has held the Shift Coordinator role the entire time. The earlier "April 2026" date is superseded but still appears in other variants' experience files.
 - **Location:** New York, NY (West Village)
-- **Source:** Title, dates, location and shift responsibilities retained from `metadata/novig-experience.toml`; guest issue resolution is also recorded in `metadata/tech-experience.toml`. Finn confirmed current employment and customer upselling in the 2026-09-09 request for a broad communications and systems resume.
+- **Source:** Title, location and shift responsibilities retained from `metadata/novig-experience.toml`; guest issue resolution is also recorded in `metadata/tech-experience.toml`. Finn confirmed current employment and customer upselling in the 2026-09-09 request for a broad communications and systems resume.
 
 **Concrete tasks performed:**
 
-- Coordinate service shifts and train new hires
+- Run shifts, coordinate service and train new hires
 - Manage the team's station rotations and make sure everyone follows the schedule and Daily Visual Planner (clarified by Finn on 2026-11-18)
 - Open and close the shop solo on some shifts (confirmed 2026-09-29)
 - Adjust the plan during peak demand
@@ -196,6 +196,11 @@ Each entry includes the canonical facts, every summary variant that's been writt
 - Solo shifts: full responsibility for the building during the shift
 - Triage of unexpected issues (broken props, equipment failure, lost kids, patron complaints)
 - Maintained safety and cleanliness standards
+- Worked concessions
+- Supported food and beverage service at galas and fundraisers; set tables and served food at a couple of donor galas
+- Coordinated with caterers for donor events
+
+**Scope:** Hands-on food service at galas is limited to a couple of donor galas. Do not present gala service as frequent or ongoing beverage service.
 
 **Transferable angles:** solo hospitality work, opening/closing procedures, live event ops, customer service under pressure, facilities management, autonomous decision-making.
 
@@ -301,6 +306,20 @@ Each entry includes the canonical facts, every summary variant that's been writt
 - Home studio setup (Scarlett 8i6 interface, Blue Bluebird mic, Adobe Audition)
 
 **Transferable angles:** sustained client work, self-employment, audio engineering, professionalism at a distance, reliability across years, working with international clients, async communication.
+
+---
+
+### Usher & Concessions - Northwest Children's Theatre
+
+- **Dates:** 2017 - 2019 (exact months unconfirmed)
+- **Location:** Portland, OR
+
+**Concrete tasks performed:**
+
+- Ushered at performances
+- Ran the concession stand, selling hot and cold food
+
+**Scope:** Separate from the performer and camp assistant role below. Finn believes they worked all the shows during this period but is not sure; do not claim every show. Exact months, shift frequency and paid status are unconfirmed. Not a leadership role.
 
 ---
 
