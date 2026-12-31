@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { fromAction } from 'svelte/attachments';
   import { sitePath } from '#lib/paths.js';
   import { reelSizes, responsive } from '#lib/images.ts';
   import type { Photo } from '#lib/types.ts';
@@ -16,7 +17,7 @@
 
 <figure class="photo-print reel-print" data-orientation={orientation} data-fastening={taped ? 'tape' : undefined}
   style:--print-width={`${photo.width}px`}>
-  <div class="photo-layers" use:paperMotion use:printEntrance>
+  <div class="photo-layers" {@attach fromAction(paperMotion)} {@attach fromAction(printEntrance)}>
     <span class="photo-arrival-shadow" aria-hidden="true"></span>
     <div class="photo-object">
       <a class="photo-mat" href={sitePath(`/media/${photo.file}`)} aria-label={`View full photo: ${photo.alt}`} data-transition-photo={photo.file}

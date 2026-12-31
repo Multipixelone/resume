@@ -20,7 +20,7 @@
     {#if variant === 'reel-and-resume'}
       <a class="lead-link" href={sitePath('/performance-reel/')}><span>Full reel</span> <Arrow /></a>
     {/if}
-    <a class:lead-link={variant === 'resume'} href={sitePath(resume.pdf)} rel="external" download={resume.filename}><span>Download resume <span class="file-label">(PDF)</span></span> <Arrow dir="down" /></a>
+    <a class={{ 'lead-link': variant === 'resume' }} href={sitePath(resume.pdf)} rel="external" download={resume.filename}><span>Download resume <span class="file-label">(PDF)</span></span> <Arrow dir="down" /></a>
     {#if variant === 'resume' && headshot}
       <a href={sitePath(headshot.pdf)} rel="external" download={headshot.filename}><span>{headshot.title} <span class="file-label">(PDF)</span></span> <Arrow dir="down" /></a>
     {/if}

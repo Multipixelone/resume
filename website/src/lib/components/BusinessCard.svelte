@@ -476,7 +476,7 @@
 </script>
 
 <figure class="business-card" aria-label="Finn Rutis's business card">
-  <div bind:this={stage} class="card-stage" class:interactive={mounted} class:dragging class:webgl>
+  <div bind:this={stage} class={['card-stage', { interactive: mounted, dragging, webgl }]}>
     <button class="card-turn" type="button" disabled={!mounted}
       aria-label={back ? 'Show front of business card' : 'Turn business card over'}
       aria-describedby={`${id}-identity ${id}-instruction ${id}-side`}

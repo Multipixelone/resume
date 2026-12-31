@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { fromAction } from 'svelte/attachments';
   import { sitePath } from '#lib/paths.js';
   import { offstageSizes, responsive } from '#lib/images.ts';
   import { escapades, statement } from '#lib/about.ts';
@@ -34,9 +35,9 @@
     </div>
     <div class="offstage-list">
       {#each escapades as item, index}
-        <article class="offstage-item" class:offstage-item--slip={!item.photo} class:offstage-item--flip={flipped[index]}>
+        <article class={['offstage-item', { 'offstage-item--slip': !item.photo, 'offstage-item--flip': flipped[index] }]}>
           {#if item.photo}
-            <div class="photo-layers" use:paperMotion>
+            <div class="photo-layers" {@attach fromAction(paperMotion)}>
               <a class="photo-mat" href={sitePath(`/media/${item.photo.file}`)} aria-label={`View full photo: ${item.photo.alt}`}>
                 <img {...responsive(item.photo.file, offstageSizes)} alt={item.photo.alt} width={item.photo.width} height={item.photo.height} loading="lazy" decoding="async" />
               </a>
