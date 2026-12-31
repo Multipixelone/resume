@@ -32,7 +32,9 @@
   show <cv-section-gap>: gap => context {
     if counter(<cv-section-gap>).get().first() > 1 {
       v(gap.amount + scale * _sectionSpread)
-    } else { gap }
+    } else {
+      gap
+    }
   }
   show <cv-entry-gap>: gap => v(gap.amount + scale * _entrySpread)
   show <cv-credits>: set table(row-gutter: scale * _creditSpread)

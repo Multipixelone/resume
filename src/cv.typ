@@ -497,7 +497,9 @@
   }
   // Only canonical theatre opts in. Other credit categories retain every row.
   let theatre = metadata.at("schema", default: none) == "theatre-shows-v1"
-  let shows = if theatre { resumeShows(metadata.shows) } else {
+  let shows = if theatre {
+    resumeShows(metadata.shows)
+  } else {
     metadata.shows.pairs()
   }
   let today = buildDate()
@@ -507,7 +509,9 @@
     } else {
       // Preserve legacy credit behavior without migrating those data files.
       let until = credit.at("upcoming_until", default: none)
-      if until == none { false } else {
+      if until == none {
+        false
+      } else {
         showUpcoming((performance_start: until), today)
       }
     }

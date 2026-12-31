@@ -45,7 +45,9 @@
         }
       }
     }
-    if split == none { title } else {
+    if split == none {
+      title
+    } else {
       [#words.slice(0, split).join(" ")\ #words.slice(split).join(" ")]
     }
   })

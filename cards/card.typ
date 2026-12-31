@@ -144,7 +144,9 @@
   let role = data.role
   let under = (
     UNDER_NAME
-      + if role != none { SMALL_CAP * ROLE + LINE_STEP } else {
+      + if role != none {
+        SMALL_CAP * ROLE + LINE_STEP
+      } else {
         ITALIC_X * PRONOUNS
       }
   )

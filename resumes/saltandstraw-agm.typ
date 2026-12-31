@@ -10,7 +10,12 @@
 #experience(
   metadata,
   title: "Food Service & Leadership",
-  only: ("shift-coordinator", "house-manager", "student-ambassador", "concessions"),
+  only: (
+    "shift-coordinator",
+    "house-manager",
+    "student-ambassador",
+    "concessions",
+  ),
 )
 #experience(
   metadata,
