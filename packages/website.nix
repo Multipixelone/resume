@@ -42,7 +42,7 @@ buildNpmPackage {
   # Both fetchNpmDeps and the build unpack the same tree and enter website/.
   # npmRoot is not forwarded to fetchNpmDeps by this pinned buildNpmPackage.
   sourceRoot = "source/website";
-  npmDepsHash = "sha256-v32V/IGmnZ+WRBabdfG1VHhbmSH9GS6cYxphtb9zgko=";
+  npmDepsHash = "sha256-SMq5gpXhdfsI//fJ77uiZRf3AkccVRXkIoIb4wjHxec=";
   env.SITE_BASE = siteBase;
   env.SITE_ORIGIN = siteOrigin;
   env.SITE_COMMIT = commit;
