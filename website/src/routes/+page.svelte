@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { fromAction } from 'svelte/attachments';
   import { sitePath } from '#lib/paths.js';
   import { portraitSizes, responsive } from '#lib/images.ts';
   import Arrow from '#lib/components/Arrow.svelte';
@@ -28,7 +29,7 @@
   </div>
 
   <div class="portrait-scene">
-    <div class="portrait-layers" use:paperMotion use:callboardEntrance>
+    <div class="portrait-layers" {@attach fromAction(paperMotion)} {@attach fromAction(callboardEntrance)}>
       <span class="portrait-backing" aria-hidden="true"></span>
       <div class="portrait-assembly">
         <div class="portrait-headshot">

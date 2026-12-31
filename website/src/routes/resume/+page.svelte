@@ -47,7 +47,7 @@
   <h2 id="credits-title">Theatre credits</h2>
   <ol class="credit-list">
     {#each data.credits as show (show.id)}
-      <li class:has-reel={show.reel}>
+      <li class={{ 'has-reel': show.reel }}>
         <div class="credit-production">
           {#if show.reel}
             <!-- The link stretches over the row, so the whole credit and its print open the show. -->

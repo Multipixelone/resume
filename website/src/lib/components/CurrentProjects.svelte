@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { fromAction } from 'svelte/attachments';
   import { onMount } from 'svelte';
   import { watchCurrentShows } from '$shows';
   import { sitePath } from '#lib/paths.js';
@@ -43,7 +44,7 @@
   <section class="now-showing section-block" aria-labelledby="current-title">
     <h2 id="current-title" class="now-heading">{current.length === 1 ? 'Current project' : 'Current projects'}.</h2>
     {#each current as show (show.id)}
-      {@const id = `show-${encodeURIComponent(show.id)}`}
+      {const id = $derived(`show-${encodeURIComponent(show.id)}`)}
       <article class="now-show" aria-labelledby={id}>
         <div class="now-copy">
           <p class="now-status">{statusLabel(show)}</p>
@@ -58,14 +59,13 @@
           </dl>
         </div>
 
-        <div class="now-aside" use:paperMotion>
+        <div class="now-aside" {@attach fromAction(paperMotion)}>
           {#if show.photo}
             <img class="now-photo" src={sitePath(show.photo)} alt={show.photo_alt ?? ''} loading="lazy" decoding="async" />
           {/if}
           <svelte:element
             this={show.ticket_url ? 'a' : 'div'}
-            class="now-stub-shadow"
-            class:now-stub-link={!!show.ticket_url}
+            class={['now-stub-shadow', { 'now-stub-link': !!show.ticket_url }]}
             href={show.ticket_url}
             aria-labelledby={show.ticket_url ? `${id}-tickets ${id} ${id}-date ${id}-run${show.livestream ? ` ${id}-stream` : ''}` : undefined}
           >

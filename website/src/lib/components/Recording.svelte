@@ -40,7 +40,7 @@
   <a class="recording-watch" href={`https://www.youtube.com/watch?v=${video.id}`} aria-label={`Watch ${video.title} on YouTube`}>Watch on YouTube <Arrow dir="out" /></a>
 {/snippet}
 
-<section class="recording" class:recording--start={start} class:recording--flyer={flyer} class:recording--playing={loaded} aria-labelledby={`recording-${video.id}`}>
+<section class={['recording', { 'recording--start': start, 'recording--flyer': flyer, 'recording--playing': loaded }]} aria-labelledby={`recording-${video.id}`}>
   {#if flyer && start}{@render startTicket()}{/if}
   <div class="recording-caption">
     <hgroup>
@@ -89,7 +89,7 @@
               alt=""
               loading={eager ? 'eager' : 'lazy'}
               fetchpriority={eager ? 'high' : 'auto'}
-              class:recording-still--letterboxed={posterQuality === 'hqdefault'}
+              class={{ 'recording-still--letterboxed': posterQuality === 'hqdefault' }}
               onerror={fallbackPoster}
               onload={(event) => { if ((event.currentTarget as HTMLImageElement).naturalWidth <= 120) fallbackPoster(); }}
             />

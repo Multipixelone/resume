@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { fromAction } from 'svelte/attachments';
   import { sitePath } from '#lib/paths.js';
   import { responsive, spreadSizes } from '#lib/images.ts';
   import type { Photo } from '#lib/types.ts';
@@ -18,7 +19,7 @@
 </script>
 
 <figure class={`photo-print photo-print--${photo.placement}`} data-fastening={fastening}>
-  <div class="photo-layers" use:paperMotion use:printEntrance>
+  <div class="photo-layers" {@attach fromAction(paperMotion)} {@attach fromAction(printEntrance)}>
     <span class="photo-backing" aria-hidden="true"></span>
     <span class="photo-arrival-shadow" aria-hidden="true"></span>
     <div class="photo-object">

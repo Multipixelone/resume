@@ -4,7 +4,7 @@ const SETTLE = 'cubic-bezier(.16, 1, .3, 1)';
 const SWING: [number, number][] = [[0, 0], [.18, 1], [.42, -.45], [.65, .18], [.84, -.06], [1, 0]];
 
 /** One opening gesture: lay down a headshot, then let its taped photo catch. */
-export const callboardEntrance: Action<HTMLElement> = (node) => {
+export const callboardEntrance: Action<HTMLElement, void> = (node) => {
   if (typeof matchMedia !== 'function') return;
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -118,7 +118,7 @@ export const callboardEntrance: Action<HTMLElement> = (node) => {
 };
 
 /** Gallery prints land corner-first, then flatten against the callboard. */
-export const printEntrance: Action<HTMLElement> = (node) => {
+export const printEntrance: Action<HTMLElement, void> = (node) => {
   if (typeof matchMedia !== 'function' || typeof IntersectionObserver !== 'function'
     || typeof node.animate !== 'function') return;
 
@@ -224,7 +224,7 @@ export const printEntrance: Action<HTMLElement> = (node) => {
 };
 
 /** Paper responds to the hand, independently of its arrival. */
-export const paperMotion: Action<HTMLElement> = (node) => {
+export const paperMotion: Action<HTMLElement, void> = (node) => {
   if (typeof matchMedia !== 'function') return;
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
